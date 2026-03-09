@@ -21,7 +21,7 @@ function renderNavbar() {
         <li><a href="../index.html#testimonials">Depoimentos</a></li>
       </ul>
       <a href="../index.html#cta" class="btn btn-secondary">Agendar Consulta</a>
-      <button class="mobile-menu-btn" aria-label="Menu">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
         </svg>
@@ -96,6 +96,26 @@ document.addEventListener('DOMContentLoaded', () => {
   const footerSlot = document.getElementById('footer-slot');
   if (navSlot) navSlot.innerHTML = renderNavbar();
   if (footerSlot) footerSlot.innerHTML = renderFooter();
+
+  // Mobile Menu Toggle Logic
+  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+  const navbarLinks = document.querySelector('.navbar-links');
+
+  if (mobileMenuBtn && navbarLinks) {
+    mobileMenuBtn.addEventListener('click', () => {
+      navbarLinks.classList.toggle('active');
+      mobileMenuBtn.classList.toggle('active');
+      document.body.style.overflow = navbarLinks.classList.contains('active') ? 'hidden' : '';
+    });
+
+    navbarLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navbarLinks.classList.remove('active');
+        mobileMenuBtn.classList.remove('active');
+        document.body.style.overflow = '';
+      });
+    });
+  }
 
   // Scroll animations
   const observer = new IntersectionObserver((entries) => {
