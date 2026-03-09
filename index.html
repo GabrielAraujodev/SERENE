@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Serene Wellness — Transforme sua saúde com uma abordagem clínica integrativa. Meditação, fitoterapia e cuidados personalizados para corpo e mente.">
+    <title>Serene Wellness — Saúde Integrativa e Bem-Estar</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 6C14 6 8 12 8 16C8 19.3 10.7 22 14 22C17.3 22 20 19.3 20 16C20 12 14 6 14 6Z' fill='%232D3A2D'/%3E%3C/svg%3E">
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#" class="navbar-logo">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                    <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M14 6C14 6 8 12 8 16C8 19.3 10.7 22 14 22C17.3 22 20 19.3 20 16C20 12 14 6 14 6Z"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M14 12V18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+                    <path d="M11.5 15L14 12.5L16.5 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                SERENE
+            </a>
+
+            <ul class="navbar-links">
+                <li><a href="#philosophy">Filosofia</a></li>
+                <li><a href="#services">Cuidados Clínicos</a></li>
+                <li><a href="#stats">Resultados</a></li>
+                <li><a href="#testimonials">Depoimentos</a></li>
+            </ul>
+
+            <a href="#cta" class="btn btn-secondary">Agendar Consulta</a>
+
+            <button class="mobile-menu-btn" aria-label="Menu" id="mobileMenuBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <line x1="3" y1="12" x2="21" y2="12" />
+                    <line x1="3" y1="18" x2="21" y2="18" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+
+                <!-- Col 1: Image with testimonial overlay -->
+                <div class="hero-image-col col-anim" style="animation-delay: 0.1s">
+                    <img src="assets/images/hero-zen.png" alt="Jardim zen com areia rastreada e bonsai" loading="eager">
+                    <div class="hero-image-overlay">
+                        <blockquote>"A abordagem mais completa de longevidade que já experimentei."</blockquote>
+                        <div class="verified">
+                            <span style="color:#EAB308">★</span> Membro Verificado
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Col 2: Center content -->
+                <div class="hero-center col-anim" style="animation-delay: 0.3s">
+                    <nav style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--muted-foreground);">
+                        <a href="#philosophy" style="color: var(--foreground); font-weight: 500;">Filosofia</a>
+                        <a href="#services">Clínica</a>
+                        <a href="#stats">Boticário</a>
+                    </nav>
+
+                    <h1 class="hero-quote">
+                        Bem-estar não é um destino, mas uma prática diária de equilíbrio, clareza e vida intencional.
+                    </h1>
+
+                    <p class="hero-description">
+                        Nossa abordagem clínica vai além do manejo de sintomas para tratar a vitalidade na raiz.
+                        Combinamos sabedoria ancestral com ciência moderna.
+                    </p>
+
+                    <div class="hero-center-image">
+                        <img src="assets/images/meditation.png" alt="Mulher meditando em floresta" loading="eager">
+                    </div>
+
+                    <div class="hero-stats-row">
+                        <span class="hero-stat-label">12k+ Membros Globais</span>
+                        <a href="#services" class="btn btn-primary" style="font-size: 0.8rem; padding: 0.6rem 1.25rem;">
+                            Explorar Metodologia
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 3: Impact card -->
+                <div class="impact-card col-anim" style="animation-delay: 0.5s">
+                    <div>
+                        <div class="impact-badge">
+                            <span class="dot"></span>
+                            IMPACTO NA COMUNIDADE
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="impact-number">94%</div>
+                        <p class="impact-description">
+                            Dos membros relatam melhoria na qualidade do sono em 14 dias.
+                        </p>
+                    </div>
+
+                    <div class="impact-bars">
+                        <div class="impact-bar" style="--progress: 82%">
+                            <span class="impact-bar-label">Redução de Cortisol</span>
+                            <span class="impact-bar-value">82%</span>
+                        </div>
+                        <div class="impact-bar" style="--progress: 65%">
+                            <span class="impact-bar-label">Flexibilidade Metabólica</span>
+                            <span class="impact-bar-value">65%</span>
+                        </div>
+                        <div class="impact-bar" style="--progress: 91%">
+                            <span class="impact-bar-label">Clareza Mental</span>
+                            <span class="impact-bar-value">91%</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MARQUEE ==================== -->
+    <section class="marquee-section">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <span class="marquee-logo">Nature's Path</span>
+                <span class="marquee-logo">Gaia Herbs</span>
+                <span class="marquee-logo">Mindvalley</span>
+                <span class="marquee-logo">Headspace</span>
+                <span class="marquee-logo">Thrive Global</span>
+                <span class="marquee-logo">Whoop</span>
+                <span class="marquee-logo">InsideTracker</span>
+                <span class="marquee-logo">Oura Health</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="marquee-logo">Nature's Path</span>
+                <span class="marquee-logo">Gaia Herbs</span>
+                <span class="marquee-logo">Mindvalley</span>
+                <span class="marquee-logo">Headspace</span>
+                <span class="marquee-logo">Thrive Global</span>
+                <span class="marquee-logo">Whoop</span>
+                <span class="marquee-logo">InsideTracker</span>
+                <span class="marquee-logo">Oura Health</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PHILOSOPHY ==================== -->
+    <section class="section section-lg philosophy" id="philosophy">
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-content animate-on-scroll">
+                    <span class="text-overline philosophy-eyebrow">Nossa Filosofia</span>
+                    <h2 class="philosophy-title">Equilíbrio entre ciência moderna e sabedoria ancestral</h2>
+                    <p class="philosophy-text">
+                        Acreditamos que a verdadeira saúde nasce do alinhamento entre corpo, mente e espírito.
+                        Nosso método clínico une protocolos baseados em evidências com práticas integrativas milenares,
+                        oferecendo um caminho personalizado para cada indivíduo.
+                    </p>
+
+                    <div class="philosophy-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✦</div>
+                            <div class="feature-text">
+                                <h4>Medicina Funcional</h4>
+                                <p>Investigação aprofundada das causas-raiz, não apenas dos sintomas.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">◈</div>
+                            <div class="feature-text">
+                                <h4>Fitoterapia Clínica</h4>
+                                <p>Formulações botânicas personalizadas com rastreabilidade completa.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">⟡</div>
+                            <div class="feature-text">
+                                <h4>Neurociência do Bem-Estar</h4>
+                                <p>Protocolos para otimização cognitiva e regulação emocional.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#services" class="btn btn-primary">Conheça Nossos Métodos</a>
+                </div>
+
+                <div class="philosophy-image animate-on-scroll delay-2">
+                    <img src="assets/images/clinic.png" alt="Interior da clínica com elementos naturais" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="text-overline">Cuidados Clínicos</span>
+                <h2>Protocolos de saúde integrativa personalizados</h2>
+                <p>Cada tratamento é desenhado com base no seu perfil bioquímico, estilo de vida e objetivos de saúde.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll delay-1">
+                    <div class="service-card-image">
+                        <img src="assets/images/meditation.png" alt="Sessão de meditação guiada" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-card-tag">Mente</span>
+                        <h3>Meditação Clínica</h3>
+                        <p>Programas personalizados de mindfulness com monitoramento de biomarcadores de estresse em
+                            tempo real.</p>
+                        <a href="#" class="service-card-link">
+                            Saiba mais
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="service-card animate-on-scroll delay-2">
+                    <div class="service-card-image">
+                        <img src="assets/images/apothecary.png" alt="Preparo de fitoterápicos" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-card-tag">Corpo</span>
+                        <h3>Boticário Natural</h3>
+                        <p>Formulações fitoterápicas proprietárias com ervas orgânicas certificadas e protocolo de
+                            dosagem personalizado.</p>
+                        <a href="#" class="service-card-link">
+                            Saiba mais
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="service-card animate-on-scroll delay-3">
+                    <div class="service-card-image">
+                        <img src="assets/images/yoga.png" alt="Yoga ao ar livre com montanhas" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-card-tag">Movimento</span>
+                        <h3>Yoga Terapêutico</h3>
+                        <p>Sessões adaptadas de yoga com foco em correção postural, mobilidade articular e redução de
+                            dor crônica.</p>
+                        <a href="#" class="service-card-link">
+                            Saiba mais
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS ==================== -->
+    <section class="section stats-section" id="stats">
+        <div class="container">
+            <div class="stats-inner">
+                <div class="stats-content animate-on-scroll">
+                    <span class="text-overline"
+                        style="color: var(--success); margin-bottom: 1rem; display: block;">Resultados
+                        Comprovados</span>
+                    <h2>Números que refletem transformação real</h2>
+                    <p>
+                        Nossos protocolos são continuamente validados com dados clínicos.
+                        Cada métrica representa mudanças mensuráveis na vida dos nossos membros.
+                    </p>
+                    <a href="#cta" class="btn btn-outline" style="color: white; border-color: rgba(255,255,255,0.3);">
+                        Comece Sua Jornada
+                    </a>
+                </div>
+
+                <div class="stats-grid animate-on-scroll delay-2">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="12847">0</div>
+                        <div class="stat-label">Membros Ativos</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="94">0%</div>
+                        <div class="stat-label">Melhoria no Sono</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="87">0%</div>
+                        <div class="stat-label">Redução do Estresse</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="4.9">0</div>
+                        <div class="stat-label">Avaliação Média</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="text-overline">Comunidade</span>
+                <h2>O que os nossos membros compartilham</h2>
+                <p>Relatos reais de transformação e autodescoberta através da saúde integrativa.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll delay-1">
+                    <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+                    <p class="testimonial-text">
+                        "Minha qualidade de sono melhorou radicalmente nas primeiras duas semanas. O protocolo de
+                        fitoterapia noturna mudou minha relação com o descanso."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MF</div>
+                        <div>
+                            <div class="testimonial-name">Marina Fonseca</div>
+                            <div class="testimonial-role">Executiva, São Paulo</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll delay-2">
+                    <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+                    <p class="testimonial-text">
+                        "A abordagem funcional identificou desequilíbrios que anos de consultas convencionais nunca
+                        detectaram. Sinto-me com 10 anos a menos."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RC</div>
+                        <div>
+                            <div class="testimonial-name">Ricardo Costa</div>
+                            <div class="testimonial-role">Empreendedor, Rio de Janeiro</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll delay-3">
+                    <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+                    <p class="testimonial-text">
+                        "O programa de meditação clínica com biofeedback transformou minha ansiedade crônica. Pela
+                        primeira vez, sinto clareza mental verdadeira."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AL</div>
+                        <div>
+                            <div class="testimonial-name">Ana Luíza Prado</div>
+                            <div class="testimonial-role">Médica, Belo Horizonte</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="section section-lg cta-section" id="cta">
+        <div class="container">
+            <div class="cta-inner animate-on-scroll">
+                <span class="text-overline" style="color: var(--success); margin-bottom: 1rem; display: block;">Comece
+                    Agora</span>
+                <h2>Sua jornada de transformação começa com um passo</h2>
+                <p>
+                    Agende uma consulta exploratória gratuita e descubra como nossa abordagem integrativa
+                    pode ser adaptada às suas necessidades únicas.
+                </p>
+                <button class="btn-cta">
+                    Agendar Consulta Gratuita
+                </button>
+                <p style="margin-top: 1rem; font-size: 0.8rem; color: rgba(255,255,255,0.4);">
+                    Sem compromisso • Resposta em até 24h
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                            <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M14 6C14 6 8 12 8 16C8 19.3 10.7 22 14 22C17.3 22 20 19.3 20 16C20 12 14 6 14 6Z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        SERENE
+                    </div>
+                    <p>Transformando vidas através da saúde integrativa. Ciência moderna, sabedoria ancestral,
+                        resultados reais.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="LinkedIn">IN</a>
+                        <a href="#" aria-label="YouTube">YT</a>
+                        <a href="#" aria-label="Twitter">X</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Cuidados</h4>
+                    <ul>
+                        <li><a href="#services">Meditação Clínica</a></li>
+                        <li><a href="#services">Fitoterapia</a></li>
+                        <li><a href="#services">Yoga Terapêutico</a></li>
+                        <li><a href="#services">Nutrição Funcional</a></li>
+                        <li><a href="#services">Biohacking</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Comunidade</h4>
+                    <ul>
+                        <li><a href="pages/blog.html">Blog</a></li>
+                        <li><a href="pages/podcast.html">Podcast</a></li>
+                        <li><a href="pages/eventos.html">Eventos</a></li>
+                        <li><a href="pages/retiros.html">Retiros</a></li>
+                        <li><a href="pages/parcerias.html">Parcerias</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="pages/sobre.html">Sobre Nós</a></li>
+                        <li><a href="pages/equipe.html">Equipe Clínica</a></li>
+                        <li><a href="pages/carreiras.html">Carreiras</a></li>
+                        <li><a href="pages/privacidade.html">Privacidade</a></li>
+                        <li><a href="pages/termos.html">Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Serene Wellness. Todos os direitos reservados.</span>
+                <span>Feito com dedicação para o bem-estar</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // ===== Navbar scroll effect =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // ===== Intersection Observer for scroll animations =====
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+
+                    // Animate impact bars
+                    if (entry.target.closest('.impact-card')) {
+                        const bars = entry.target.querySelectorAll('.impact-bar');
+                        bars.forEach((bar, i) => {
+                            setTimeout(() => bar.classList.add('animated'), 300 + i * 200);
+                        });
+                    }
+
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+        // ===== Impact bars (hero) — animate on load =====
+        setTimeout(() => {
+            document.querySelectorAll('.impact-bar').forEach((bar, i) => {
+                setTimeout(() => bar.classList.add('animated'), 800 + i * 250);
+            });
+        }, 500);
+
+        // ===== Counter animation for stats =====
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNumbers = entry.target.querySelectorAll('.stat-number');
+                    statNumbers.forEach(num => {
+                        const target = parseFloat(num.dataset.target);
+                        const isFloat = target % 1 !== 0;
+                        const isPercentage = num.textContent.includes('%');
+                        const duration = 2000;
+                        const start = performance.now();
+
+                        const animate = (currentTime) => {
+                            const elapsed = currentTime - start;
+                            const progress = Math.min(elapsed / duration, 1);
+                            // Ease out cubic
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = eased * target;
+
+                            if (isFloat) {
+                                num.textContent = current.toFixed(1);
+                            } else if (isPercentage) {
+                                num.textContent = Math.floor(current) + '%';
+                            } else {
+                                num.textContent = Math.floor(current).toLocaleString('pt-BR');
+                            }
+
+                            if (progress < 1) {
+                                requestAnimationFrame(animate);
+                            }
+                        };
+
+                        requestAnimationFrame(animate);
+                    });
+
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+
+        document.querySelectorAll('.stats-grid').forEach(el => counterObserver.observe(el));
+
+        // ===== Smooth anchor scrolling =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
